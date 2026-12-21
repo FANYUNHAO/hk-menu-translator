@@ -1,0 +1,30 @@
+{
+  "unit_tests": 21,
+  "all_passed": true,
+  "random_budget_cases": 100,
+  "browser_checks": {
+    "passed": true,
+    "errors": [],
+    "api": {
+      "no_token": 403,
+      "no_confirmation": 400
+    },
+    "mobile": {
+      "scroll": 390,
+      "client": 390
+    },
+    "checks": [
+      "sample disclosure",
+      "confirmation guard",
+      "budget filtering",
+      "beef filtering",
+      "mobile width",
+      "no solution",
+      "allergen question"
+    ]
+  },
+  "live_ai_tested": false,
+  "real_menu_images_tested": 0,
+  "user_study_participants": 0,
+  "scope": "Authored menu and deterministic software checks only. No OCR accuracy or user satisfaction result is measured."
+}

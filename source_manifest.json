@@ -1,0 +1,46 @@
+[
+  {
+    "menu_id": "HK01",
+    "original_filename": "1cb4e1806ed2e88476f5d3707d30a5da.jpg",
+    "file": "HK01.jpg",
+    "sha256": "5d2c6cc26e693c4a43feeb9278b24db7239bbc08ad2b6888e913e673642da474",
+    "source": "User supplied 2026-11-18",
+    "restaurant_name": null,
+    "permission": "To be confirmed by user",
+    "independent_human_review": "Pending",
+    "live_app_extraction": "Not run"
+  },
+  {
+    "menu_id": "HK02",
+    "original_filename": "ef24eeb195e34162bc849676e9111494.jpg",
+    "file": "HK02.jpg",
+    "sha256": "333138748f8651b80dbe97a6adf6cf2a0f9255309099b8c84039942ddf8de993",
+    "source": "User supplied 2026-11-18",
+    "restaurant_name": null,
+    "permission": "To be confirmed by user",
+    "independent_human_review": "Pending",
+    "live_app_extraction": "Not run"
+  },
+  {
+    "menu_id": "HK03",
+    "original_filename": "ec448c56b08b7b69a57ced8136d1ed50.jpg",
+    "file": "HK03.jpg",
+    "sha256": "26e077907e1eab9333fa8c000bf88e06dce3d07b813c26d1ecff8a25e61e3d11",
+    "source": "User supplied 2026-11-18",
+    "restaurant_name": null,
+    "permission": "To be confirmed by user",
+    "independent_human_review": "Pending",
+    "live_app_extraction": "Not run"
+  },
+  {
+    "menu_id": "HK04",
+    "original_filename": "11e997a837fae6c1a8cca88276be16e1.jpg",
+    "file": "HK04.jpg",
+    "sha256": "26e6c4800ab0bd2bf5447fb1bce91bfe22301b49fcea3d72d71f297d056974f0",
+    "source": "User supplied 2026-11-18",
+    "restaurant_name": null,
+    "permission": "To be confirmed by user",
+    "independent_human_review": "Pending",
+    "live_app_extraction": "Not run"
+  }
+]

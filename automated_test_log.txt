@@ -1,0 +1,26 @@
+test_allergen_questions (test_core.MenuTests.test_allergen_questions) ... ok
+test_bounded_menu (test_core.MenuTests.test_bounded_menu) ... ok
+test_conditions_excluded (test_core.MenuTests.test_conditions_excluded) ... ok
+test_decimal (test_core.MenuTests.test_decimal) ... ok
+test_duplicate_ids (test_core.MenuTests.test_duplicate_ids) ... ok
+test_empty_menu (test_core.MenuTests.test_empty_menu) ... ok
+test_exact_boundary (test_core.MenuTests.test_exact_boundary) ... ok
+test_fraction_cent (test_core.MenuTests.test_fraction_cent) ... ok
+test_image_format (test_core.MenuTests.test_image_format) ... ok
+test_injected_explanation_id (test_core.MenuTests.test_injected_explanation_id) ... ok
+test_invalid_category (test_core.MenuTests.test_invalid_category) ... ok
+test_low_budget (test_core.MenuTests.test_low_budget) ... ok
+test_negative_price (test_core.MenuTests.test_negative_price) ... ok
+test_no_drink (test_core.MenuTests.test_no_drink) ... ok
+test_nonfinite_price (test_core.MenuTests.test_nonfinite_price) ... ok
+test_random_budget_invariants (test_core.MenuTests.test_random_budget_invariants) ... ok
+test_sample_budget (test_core.MenuTests.test_sample_budget) ... ok
+test_source_membership (test_core.MenuTests.test_source_membership) ... ok
+test_unknown_preference (test_core.MenuTests.test_unknown_preference) ... ok
+test_unknown_price_excluded (test_core.MenuTests.test_unknown_price_excluded) ... ok
+test_zero_budget (test_core.MenuTests.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.019s
+
+OK

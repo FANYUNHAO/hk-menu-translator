@@ -1,0 +1,13 @@
+{
+  "notes": "AUTHORED DEMONSTRATION MENU. Not a real restaurant menu, OCR result or user study. Standalone prices only. Ingredients and kitchen practices need staff confirmation.",
+  "items": [
+    {"id":"M1","name":"番茄炒蛋飯","translation":"Tomato and scrambled egg rice","explanation":"Rice with tomato and egg. Stock, sauces and cooking fat are not specified.","category":"food","price":42,"unresolved":false},
+    {"id":"M2","name":"沙爹牛肉麵","translation":"Satay beef noodles","explanation":"Noodles with beef and satay sauce. Sauce may contain peanut; ask staff.","category":"food","price":48,"unresolved":false},
+    {"id":"M3","name":"火腿蛋三文治","translation":"Ham and egg sandwich","explanation":"Sandwich containing named ham and egg. Bread and sauces require confirmation.","category":"food","price":26,"unresolved":false},
+    {"id":"M4","name":"鮮茄雜菜飯","translation":"Tomato and mixed vegetable rice","explanation":"Vegetable rice. A vegetable name does not establish vegetarian or halal preparation.","category":"food","price":44,"unresolved":false},
+    {"id":"D1","name":"熱奶茶","translation":"Hot milk tea","explanation":"Tea with milk. Ask about milk type and sugar.","category":"drink","price":16,"unresolved":false},
+    {"id":"D2","name":"熱檸茶","translation":"Hot lemon tea","explanation":"Tea with lemon. Sugar can be requested separately.","category":"drink","price":14,"unresolved":false},
+    {"id":"D3","name":"熱咖啡","translation":"Hot coffee","explanation":"Ask staff to confirm milk and sugar preferences.","category":"drink","price":18,"unresolved":false},
+    {"id":"M5","name":"A餐 配飲品","translation":"Set A with a drink","explanation":"Contents and price are unclear. Confirm with staff before choosing.","category":"food","price":null,"price_note":"Unclear set conditions","unresolved":true}
+  ]
+}

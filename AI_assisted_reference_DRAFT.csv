@@ -1,0 +1,15 @@
+﻿menu_id,visible_label_or_group,visible_hkd,conditions,review_check
+HK01,D01 上湯淨麵,22,Soup noodle column; dry column has dash,Single-column price; not two prices for every row
+HK01,D02 蠔油撈麵,34,Dry noodle column; soup column has dash,Do not shift columns
+HK01,D04 切雞湯麵,38 / 46,Soup / dry columns,Variant must be chosen; not a 38-dollar dry noodle
+HK01,D35 豬雜飯,50,Rice offer includes hot drink or soup; cold upgrade +5,Treat package conditions explicitly
+HK01,D50 牛三寶飯,55,Rice offer includes hot drink or soup; cold upgrade +5,Do not confuse with standalone D57
+HK01,D52 淨豬手,120,Standalone plate; combination surcharge note applies,Not 12 or a rice meal
+HK01,D57 淨牛三寶,150,牛肚、牛筋、牛腩; different from rice/noodle variant,Keep distinct source identity
+HK01,D60 炸魚皮,22,Standalone item,Contrast with small fish-skin noodle add-on +12
+HK02,午餐：蔥油雞翼火腿飯等九款,53,Shared lunch-set price; hot drink / soup; cold +5; soda/special hot +8; special cold +12,Do not invent separate 53-dollar drinks
+HK03,公仔麵餐,40,06:30–16:00; choices and extra toppings; some labels covered,Do not reconstruct covered words
+HK03,出前一丁,5,"Upgrade surcharge, not a standalone noodle price",Do not recommend a 5-dollar meal
+HK03,熱飲 / 凍飲,3 / 5,Added drink prices on this set,Do not borrow free-drink policy from HK04
+HK04,百搭麵常餐,45,06:30–16:00; one main plus two accompaniments; hot drink included; cold +5,Base set is 45; selection must be explicit
+HK04,配料被遮擋部分,,Visible foil obscures an additional option,Leave unknown; do not fabricate
